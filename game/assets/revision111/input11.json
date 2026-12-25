@@ -1,0 +1,39 @@
+{
+  "source_subject": "Classroom study, simulated layout",
+  "old_visual": "T10_KEEP_C_F4_W",
+  "old_collision": "COL_IN_C_F4",
+  "room_key": "C4-01",
+  "visual": [
+    {
+      "path": "res://assets/revision111/keep13-C4-west.glb",
+      "sha256": "d6747804a504f000cac691ebcb6b5ce4f1bef9afc97150bdd3edcd9f5e739efe",
+      "label": "C13_KeptVisual"
+    },
+    {
+      "path": "res://assets/revision111/classroom13-direct.glb",
+      "sha256": "68316b136ce252664dc6ef2226cea772f9eb80b1befefeaaffa4cc30c3bc505a",
+      "label": "C13_DirectClassroom"
+    },
+    {
+      "path": "res://assets/revision111/keep13-prior-equipment.glb",
+      "sha256": "f54099acb8a490277f5aced1a5fcaa7d43be5019d35a60b796a79d76dfed2135",
+      "label": "C13_KeptCorridorFixture"
+    },
+    {
+      "path": "res://assets/revision111/class11-board-a.glb",
+      "label": "Fictional_Student_Bulletin_A",
+      "sha256": "deffc84b78a5d47769e9bdd4cc0060d76b8f347271ed66785e2d582e248342ed"
+    },
+    {
+      "path": "res://assets/revision111/class11-bins.glb",
+      "label": "Two_Used_Classroom_Bins",
+      "sha256": "d53a96141270de53fd7daef9d8438075331afdc85727c0f9c50583428b022011"
+    }
+  ],
+  "collision": {
+    "path": "res://assets/revision111/classroom13-collision.glb",
+    "sha256": "4fd2d0ce8dce5c7631ce7da021d0725648a11fa1ce365ccc263bd31147da9459",
+    "label": "C13_Proxy"
+  },
+  "optional_board": "props11/class11-board-b.glb, swap the board A row; never fit both"
+}

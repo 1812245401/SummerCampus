@@ -1,0 +1,36 @@
+{
+  "stone": {
+    "derived_from_08_material": "CC0 · concrete_pavement_02 · 08 PBR",
+    "cc_license": "CC0 original Poly Haven (see work/dot08/app/material08.json)",
+    "original_embedded_sha256": [
+      "e129ee6b59b6ed7f65b4c4c5ba9eb583d13d040ec26bef5d5d4e0080fe342e7a",
+      "31db270fb5f33732bd2099086c292f30d891485cb18505a0780f93812e608f24"
+    ],
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "permitted_math": "joint-protected fine albedo noise reduction; raised applied roughness floor; UV scale unchanged",
+    "outputs": {
+      "stone-base09.jpg": "631aa861259eba886a8249c9806d7bdf15d9e93fdba4476b12acc9b5d6a4d984",
+      "stone-rough09.png": "bd2cd3850fafcdbd93dd76eadf0f54f7787efca4a0c7730dcc6b77479b43f64c"
+    }
+  },
+  "brick": {
+    "derived_from_08_material": "CC0 · red_bricks_04 · 08 PBR",
+    "cc_license": "CC0 original Poly Haven (see work/dot08/app/material08.json)",
+    "original_embedded_sha256": [
+      "6f6961031e8a85dc1a09cb6e6891d63d3c9baed8a0598f917856aa863d813828",
+      "b4a0bb6761ffa73074c75664f1f4ee3cc98e0bda226644aafe7239417cd56e56"
+    ],
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "permitted_math": "joint-protected fine albedo noise reduction; raised applied roughness floor; UV scale unchanged",
+    "outputs": {
+      "brick-base09.jpg": "da0bd685883e2998b785c3a8e0b71105cc64c0305b806a548d5b69ad0805827e",
+      "brick-rough09.png": "71d230468cd1c3ae244bab0a947d31f0d77e6476f1d3b65f46bd51d7dc00c8ce"
+    }
+  }
+}
