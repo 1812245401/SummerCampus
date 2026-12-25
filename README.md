@@ -56,6 +56,19 @@ godot --path game
 
 文件名中的数字沿用开发时的模块编号，均属于同一份工程。部分生成数据以运行时格式保留，历史工具链和每一步生成脚本未全部收录。
 
+## 启动检查
+
+在仓库根目录完成首次导入后，可以运行以下检查。PowerShell 中请用本机的 Godot 控制台程序替换 `godot`。
+
+```sh
+godot --headless --path game --script "$PWD/tests/smoke.gd" -- explore
+godot --headless --path game --script "$PWD/tests/smoke.gd" -- solo
+```
+
+两项检查都从实际首页进入，等待校园加载和玩家物理更新。第二项还会核对四个模式按钮、局域网入口及一名本地玩家与十五名电脑角色的开局。已在 Windows、Godot 4.8 stable 无窗口模式下通过。三份母版已用 Blender 5.3.1 重新打开。
+
+检查范围不含图形渲染、整局流程、多设备联机和 Android 实机运行。
+
 ## 许可
 
 本项目原创代码、原创模型与原创素材按 [MIT License](LICENSE) 开放。字体、外部模型及纹理保留各自许可，详见[来源说明](THIRD_PARTY.md)。项目已停止更新，欢迎 Fork 后继续创作。
